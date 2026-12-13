@@ -126,7 +126,7 @@ const subscribeCard = () => `<a class="sub-card" href="${SITE.newsletter}" targe
 
 function listRow(p, i) {
   const ext = p.external ? ' target="_blank" rel="noopener"' : '';
-  const meta = [...p.tags, monthYear(p.date)].join(' · ') + (p.external ? ' · on Medium' : ` · ${p.minutes} min read`);
+  const meta = [...p.tags, monthYear(p.date)].join(' · ') + (p.external ? (p.external.includes('linkedin.com') ? ' · on LinkedIn' : ' · on Medium') : ` · ${p.minutes} min read`);
   return `<a href="${esc(p.localUrl)}" class="letter-row"${ext}>
 <div class="ln">${String(i + 1).padStart(2, '0')}</div>
 <div><div class="lt">${esc(p.title)}</div><div class="ls">${esc(meta)}</div>${p.summary ? `<div class="lsum">${esc(p.summary)}</div>` : ''}</div>
