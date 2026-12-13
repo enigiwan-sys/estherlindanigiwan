@@ -94,7 +94,7 @@ function shell({ title, description, canonical, ogType = 'website', body }) {
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="author" content="${esc(SITE.author)}"/>
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.title)}" href="/feed.xml"/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/writing.css"/>
 </head>
 <body>
