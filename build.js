@@ -14,7 +14,7 @@ const SITE = {
   url: 'https://estherlindanigiwan.com',
   title: 'Esther Linda Nigiwan: Writing',
   author: 'Esther Linda Nigiwan',
-  role: 'Chief Revenue Officer, Vult SL',
+  role: 'COO, Vult SL',
   description:
     'Practitioner notes on African fintech: market entry, partnerships, regulation, distribution and building teams that scale.',
   newsletter: 'https://www.linkedin.com/newsletters/africa-fintech-insider-7473355297621745665',
